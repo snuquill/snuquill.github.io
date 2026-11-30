@@ -4,58 +4,64 @@
       "name": "Exec Team",
       "members": [
         {
-          "name": "Lee Hee Seo",
-          "role": "Editor-in-Chief, <br>Short Articles Editor",
-          "email": "heeseolee@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/19c970b7-848e-4e8c-833a-202475180ef0.jpg"
-        },
-        {
           "name": "Chae Soomin",
-          "role": "Editor-at-Large, <br>A&C Editor",
-          "email": "soominchae@naver.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/ecfb99d0-ab90-41b2-813e-acd367b9c422.jpg"
+          "role": "Editor-in-Chief",
+          "email": "chaeagnes22@gmail.com",
+          "image": ""
         },
         {
-          "name": "Hyun Jooyoung",
-          "role": "Website Administrator",
-          "email": "zoozero@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/718a75f3-bf32-4a8d-be4d-bc111d7801c5.jpg"
+          "name": "Lee Eusun",
+          "role": "Editor-at-Large, <br>Short Articles Editor",
+          "email": "stillshiningsunny@gmail.com",
+          "image": ""
         },
         {
-          "name": "Vu Hana",
+          "name": "Moon Seowon",
           "role": "Director of Strategy",
-          "email": "snuquill@gmail.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "email": "seowonmoon0401@gmail.com",
+          "image": ""
         },
         {
-          "name": "Shin Hyewon",
+          "name": "Jang Amy",
           "role": "Director of Art",
-          "email": "ixnerpeaxe@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
-        },
-        {
-          "name": "Kang Dayoon",
-          "role": "A&C Subeditor",
-          "email": "dykang22@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/ed574191-3366-4329-89e5-a1f89aa3323c.jpg"
+          "email": "wkddodus7777@naver.com",
+          "image": ""
         },
         {
           "name": "Yoon Jaein",
-          "role": "Features Editor",
-          "email": "jane01@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "role": "A&C Editor",
+          "email": "janeyoon0128@naver.com",
+          "image": ""
         },
         {
           "name": "Lee Yeryoung",
-          "role": "Features Subeditor",
-          "email": "yeryounglee@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "role": "Features Editor",
+          "email": "yeryounglee@gmail.com",
+          "image": ""
         },
         {
-          "name": "Kim Suk Hee",
-          "role": "SNUS Editor",
-          "email": "snuquill@gmail.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "name": "Adam Hugo",
+          "role": "Features Subeditor",
+          "email": "hugoadam7@gmail.com",
+          "image": ""
+        },
+        {
+          "name": "Hyun Jooyoung",
+          "role": "SNUS Editor, <br>Website Administrator",
+          "email": "jooyounghyun3.14@gmail.com",
+          "image": ""
+        },
+        {
+          "name": "Park Yoojin",
+          "role": "SNUS Subeditor",
+          "email": "yourgenie.bak@gmail.com",
+          "image": ""
+        },
+        {
+          "name": "Phan Bao Duc Phat",
+          "role": "Website Administrator",
+          "email": "phatpcv@gmail.com",
+          "image": ""
         }
       ]
     },
@@ -63,22 +69,22 @@
       "name": "Features Team",
       "members": [
         {
-          "name": "Kim Juhyung",
+          "name": "Kim Seoyoung",
           "role": "Features Reporter",
-          "email": "csjay@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "email": "kailey2776@gmail.com",
+          "image": ""
         },
         {
-          "name": "Moon Seowon",
+          "name": "Lim JunSeop",
           "role": "Features Reporter",
-          "email": "imseowon@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "email": "junseop225@gmail.com",
+          "image": ""
         },
         {
-          "name": "Park Yoo Jin",
+          "name": "Song Dayoun",
           "role": "Features Reporter",
-          "email": "ugenie0925@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "email": "ekdus2048@gmail.com",
+          "image": ""
         }
       ]
     },
@@ -86,45 +92,45 @@
       "name": "SNUS Team",
       "members": [
         {
-          "name": "Lim JunSeop",
+          "name": "Park Hyunwoo",
           "role": "SNUS Reporter",
-          "email": "junseop225@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "email": "buischool@naver.com",
+          "image": ""
         },
         {
-          "name": "Lee Doyeon",
+          "name": "Shin Junyoung",
           "role": "SNUS Reporter",
-          "email": "doyeon327@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "email": "csjr1003@gmail.com",
+          "image": ""
         },
         {
-          "name": "Do Quyen",
+          "name": "Lee Lin",
           "role": "SNUS Reporter",
-          "email": "doquyen0604@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
-        }
+          "email": "lephuonglinhh.1109@gmail.com",
+          "image": ""
+        },
       ]
     },
     {
       "name": "A&C Team",
       "members": [
         {
-          "name": "Lee Eusun",
+          "name": "Ro Yukyeong",
           "role": "A&C Reporter",
-          "email": "snuquill@gmail.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "email": "mil.ieie1009@gmail.com",
+          "image": ""
         },
         {
-          "name": "Rishika Mahanta",
+          "name": "Cho Cathy",
           "role": "A&C Reporter",
-          "email": "rishikamahanta628@gmail.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "email": "cathycho086@gmail.com",
+          "image": ""
         },
         {
-          "name": "Rhyu Suah",
+          "name": "Castro Ruiz Julissa Raquel",
           "role": "A&C Reporter",
-          "email": "suahrhyu@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "email": "julissaruiz9hn@gmail.com",
+          "image": ""
         }
       ]
     },
@@ -132,28 +138,52 @@
       "name": "Art Team",
       "members": [
         {
-          "name": "Park Josephine Daeun",
-          "role": "Features Designer, Photographer",
-          "email": "snuquill@gmail.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "name": "Jang Amy",
+          "role": "Designer, Photographer",
+          "email": "wkddodus7777@naver.com",
+          "image": ""
         },
         {
-          "name": "Ian Musembi",
+          "name": "Musembi Ian",
           "role": "Photographer",
-          "email": "snuquill@gmail.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "email": "iandungeon@gmail.com",
+          "image": ""
         },
         {
-          "name": "Nam Hee Su",
-          "role": "SNUS designer",
-          "email": "snuquill@gmail.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "name": "Joo Siyeon Victoria",
+          "role": "Designer",
+          "email": "victoria.joo@yahoo.com",
+          "image": ""
         },
         {
-          "name": "Shin Yeji",
-          "role": "A&C Designer",
-          "email": "snuquill@gmail.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "name": "Cho Sumin",
+          "role": "Photographer",
+          "email": "whtnals42@snu.ac.kr",
+          "image": ""
+        },
+        {
+          "name": "Lee Jinyang",
+          "role": "Designer",
+          "email": "ljy050912@naver.com",
+          "image": ""
+        },
+        {
+          "name": "Uyar Irem",
+          "role": "Designer",
+          "email": "iremnuyar@gmail.com",
+          "image": ""
+        },
+        {
+          "name": "Kirsch Ellie",
+          "role": "Designer",
+          "email": "egkirsch@outlook.com",
+          "image": ""
+        },
+        {
+          "name": "Zhang Rui Rui",
+          "role": "Designer",
+          "email": "Lisa.ruirui.zhang@gmail.com",
+          "image": ""
         }
       ]
     },
@@ -162,39 +192,45 @@
       "members": [
         {
           "name": "Moon Seowon",
-          "role": "Strategic Planner <br>(Marketing)",
-          "email": "imseowon@snu.ac.kr",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "role": "Strategic Planner",
+          "email": "seowonmoon0401@gmail.com",
+          "image": ""
         },
         {
-          "name": "Calina Pamplona",
-          "role": "Strategic Planner <br>(Marketing)",
-          "email": "snuquill@gmail.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "name": "Pamplona Calina",
+          "role": "Strategic Planner",
+          "email": "calinayupamplona@gmail.com",
+          "image": ""
         },
         {
-          "name": "Kim Yunsol",
-          "role": "Strategic Planner <br>(External Relations)",
-          "email": "snuquill@gmail.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "name": "Shen Louis Adam Hugo",
+          "role": "Strategic Planner",
+          "email": "hugoadam7@gmail.com",
+          "image": ""
         },
         {
-          "name": "Jun Injoon",
-          "role": "Strategic Planner <br>(External Relations)",
-          "email": "snuquill@gmail.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "name": "Park Hyunmin",
+          "role": "Strategic Planner",
+          "email": "bagh2264@gmail.com",
+          "image": ""
         },
         {
-          "name": "Kim Wonyoung",
-          "role": "Strategic Planner <br>(Accounting)",
-          "email": "snuquill@gmail.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "name": "Kim Jinwook",
+          "role": "Strategic Planner",
+          "email": "kjw_0582@naver.com",
+          "image": ""
         },
         {
-          "name": "Lee Hien Minh",
-          "role": "Strategic Planner <br>(Accounting)",
-          "email": "snuquill@gmail.com",
-          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/5951fd15-f030-4ff6-af29-0bddcd41a036.jpg"
+          "name": "Ahn Sukho",
+          "role": "Strategic Planner",
+          "email": "aaa782ccc@gmail.com",
+          "image": ""
+        },
+        {
+          "name": "Kim Mijin",
+          "role": "Strategic Planner",
+          "email": "jade.mijin@gmail.com",
+          "image": ""
         }
       ]
     }
