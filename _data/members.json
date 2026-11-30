@@ -59,7 +59,7 @@
         },
         {
           "name": "Phan Bao Duc Phat",
-          "role": "Website Administrator",
+          "role": "Website Administrator,<br>Photographer",
           "email": "phatpcv@gmail.com",
           "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/86th+members/Ph%C3%A1t+%C4%90%E1%BB%A9c.jpg"
         }
@@ -231,6 +231,12 @@
           "role": "Strategic Planner",
           "email": "jade.mijin@gmail.com",
           "image": ""
+        },
+        {
+          "name": "Phan Bao Duc Phat",
+          "role": "Website Administrator,<br>Photographer",
+          "email": "phatpcv@gmail.com",
+          "image": "https://snuquill-public-s3.s3.ap-northeast-2.amazonaws.com/photo/staff-profile/86th+members/Ph%C3%A1t+%C4%90%E1%BB%A9c.jpg"
         }
       ]
     }
