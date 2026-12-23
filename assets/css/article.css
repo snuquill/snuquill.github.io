@@ -32,6 +32,11 @@
     width: 95%;
     max-width: 720px;
 }
+.headline > h1 {
+    margin: 1em 0;
+    font-size: inherit;
+    font-weight: inherit;
+}
 .article-content {
     flex-direction: column;
     color: var(--Text-Color);

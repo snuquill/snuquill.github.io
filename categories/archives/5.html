@@ -8,18 +8,18 @@ permalink: /archives/5/
 
 <div class="archives-page-container">
   <div class="archives-name">
-    <h3>Issue</h3>
+    <h1>Issue</h1>
   </div>
 
   <div class="archives-container">
-    {% for issue in archives offset:48 %}    <div class="magazine-card" onclick="window.open('{{ issue.pdf }}')">
+    {% for issue in archives offset:48 %}    <div class="magazine-card card">
 
       <div class="magazine-cover-img-container">
-        <img src="{{ issue.cover_image }}" alt="Volume {{ issue.volume }} cover">
+        <img src="{{ issue.cover_image }}" alt="">
       </div>
 
       <div class="volume-number-container">
-        Volume {{ issue.volume }}
+        <a class="card-link" href="{{ issue.pdf }}" target="_blank" rel="noopener">Volume {{ issue.volume }}</a>
       </div>
 
     </div>
@@ -27,7 +27,7 @@ permalink: /archives/5/
   </div>
 
     </div>
-    <div class="page-flipper-container">
-        <a class="page-element prev" href="/archives/0" style="display:none;">0</a><a class="page-element" href="/archives/1">1</a><a class="page-element" href="/archives/2">2</a><a class="page-element" href="/archives/3">3</a><a class="page-element" href="/archives/4">4</a><a class="page-element current-element" href="/archives/5">5</a><a class="page-element next" href="/archives/6" style="display:none;">6</a>
+    <div class="page-flipper-container" role="navigation" aria-label="Pages">
+        <a class="page-element" href="/archives/1">1</a><a class="page-element" href="/archives/2">2</a><a class="page-element" href="/archives/3">3</a><a class="page-element" href="/archives/4">4</a><a class="page-element current-element" aria-current="page" href="/archives/5">5</a>
     </div>
 </div>

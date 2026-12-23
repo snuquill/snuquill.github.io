@@ -8,11 +8,11 @@
     <div class="features-intro-container">
         <div class="features-intro-title">
             
-            <h3>{{ page.title }}</h3>
+            <h1>{{ page.title }}</h1>
 
         </div>
         <div class="features-intro-content" >
-            <h2>{{ page.intro }}</h2>
+            <p>{{ page.intro }}</p>
              <!-- 퀵 메뉴 바 -->
             <hr class="quickNavBar-line" style="border: 1.5px solid #fb4e26">
         </div>
@@ -25,16 +25,14 @@
         <div class="articles-list" id="articlesList">
             {% assign offset = page.page_num | minus:1 | times: 10 %}
             {% for post in sorted_posts limit:10 offset:offset %}
-            <div
-            class="article hover-pointer article-item"
-            onclick="window.location.href='{{ post.url }}'">
+            <div class="article article-item card">
 
             <div class="article-thumbnail">
-                <img src="{{ post.picture_url }}" alt="{{ post.title }}">
+                <img src="{{ post.picture_url }}" alt="">
             </div>
 
             <div class="article-preview-container">
-                <div class="article-preview-title">{{ post.title }}</div>
+                <h2 class="article-preview-title"><a class="card-link" href="{{ post.url }}">{{ post.title }}</a></h2>
                 <div class="article-preview-author">{{ post.author_name }}</div>
                 <div class="article-preview-content">
                 {{ post.content | strip_html | truncate: 200 }}
@@ -44,15 +42,13 @@
             {% endfor %}
       </div>
     </div>
-        <div class="page-flipper-container" style="margin: 10px 0; font-size: 20px;">
-            <a class="page-element prev" href="/{{ page.link }}/0" style="display:none;">0</a>
+        <div class="page-flipper-container" role="navigation" aria-label="Pages" style="margin: 10px 0; font-size: 20px;">
             {% for i in (1..total_pages) %}
 
-            <a class="page-element {% if i == page.page_num %}current-element{% endif %}" href="/{{ page.link }}/{{ i }}">
+            <a class="page-element {% if i == page.page_num %}current-element{% endif %}" href="/{{ page.link }}/{{ i }}"{% if i == page.page_num %} aria-current="page"{% endif %}>
                 {{ i }}
             </a>
             {% endfor %}
-            <a class="page-element next" href="/{{ page.link }}/6" style="display:none;">6</a>
         </div>
   </div>
 </main>

@@ -8,6 +8,7 @@
 }
 
 .meet-the-staff-title {
+    margin: 0;
     color: var(--Main-Color);
     text-align: center;
     font-size: 20px;
