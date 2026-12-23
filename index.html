@@ -9,7 +9,7 @@ title: SNU QUILL
                 {% assign top = site.data.homepage.top_article %}
 
                 <div class="top-article card"
-                    style="background-image: url('{{ top.image }}'); background-size: contain;">
+                    style="background-image: url('{{ top.image }}'); background-size: cover; background-position: center; background-repeat: no-repeat;">
 
                     <div class="top-article-title">
                         <h2><a class="card-link" href="{{ top.link }}">{{ top.title }}</a></h2>
@@ -61,9 +61,11 @@ title: SNU QUILL
                     </div>
                 </div>
             </div>
+            {% if site.data.homepage.recruiting_open %}
             <a class="ad-banner" href="/join-us">
                 <img src="/assets/images/ad.jpg" alt="The SNU Quill is recruiting. See how to apply.">
             </a>
+            {% endif %}
             <div class="magazine-archive-container">
                 <div class="magazine-archive-slider">
 

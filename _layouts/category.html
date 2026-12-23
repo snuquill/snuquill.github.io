@@ -21,7 +21,7 @@
         {% assign filtered_posts = site.articles | where: "category", page.category %}
         {% assign sorted_posts = filtered_posts | sort: "publish_date" | reverse %}
         {% assign total_posts = sorted_posts.size %}
-        {% assign total_pages = total_posts | divided_by: 10 | plus:1 %}
+        {% assign total_pages = total_posts | plus: 9 | divided_by: 10 %}
         <div class="articles-list" id="articlesList">
             {% assign offset = page.page_num | minus:1 | times: 10 %}
             {% for post in sorted_posts limit:10 offset:offset %}
