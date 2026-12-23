@@ -46,7 +46,7 @@
                         {% assign end = edition.end | date: "%s" %}
 
                         {% if pub > start and pub < end %}
-                            <div class="edition" style="line-height: 1;"><small><strong style="color: #FB4E26;">{{ edition.name }}</strong><br>{{ edition.sem }} Semester</small></div>
+                            <div class="edition" style="line-height: 1;"><small><strong style="color: var(--Main-Color);">{{ edition.name }}</strong><br>{{ edition.sem }} Semester</small></div>
                             {% break %}
                         {% endif %}
                         {% endfor %}                        

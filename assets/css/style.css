@@ -8,7 +8,7 @@
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  --Main-Color: #FB4E26;
+  --Main-Color: #CC330D; /* readable on white and on --Sub-Color (at least 4.5:1) */
   --Sub-Color: #ffede9;
   --Line-Color: #D9D9D9;
   --Text-Color: #666666;
@@ -69,14 +69,14 @@ header{
     font-size: 20px;
     letter-spacing: 2.8px;
     text-align: center;
-    color: #FB4E26;
+    color: var(--Main-Color);
 }
 .logo #com-since {
     margin: 0;
     font-size: 14px;
     letter-spacing: 0.28px;
     text-align: center;
-    color: #FB4E26;
+    color: var(--Main-Color);
 }
 nav{
   margin-top: 48px;
@@ -106,7 +106,7 @@ ul li a{
   color: var(--Sub-Color);
 }
 ul li a:hover{
-  background-color: #d8300a;
+  background-color: #A82A0A;
   color:#f9f9f9
 }
 
@@ -138,7 +138,7 @@ footer{
 }
 
 .footer .content span a {
-  color: #eee;
+  color: var(--Sub-Color);
   text-decoration: none;
   transition: color 0.2s ease-in-out;
 }
