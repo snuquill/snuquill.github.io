@@ -1,3 +1,8 @@
+- name: "86th Edition"
+  sem: "2026 Fall"
+  start: 2026-10-30
+  end: 2027-04-01
+
 - name: "85th Edition"
   sem: "2026 Spring"
   start: 2026-04-01

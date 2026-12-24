@@ -23,7 +23,7 @@
     flex-shrink: 0;
 }
 
-.features-intro-title>h3 {
+.features-intro-title>h1 {
     color: var(--Main-Color);
     margin: 0;
     /* Heading 3 */
@@ -39,7 +39,7 @@
     height: 100%;
 }
 
-.features-intro-content>h2 {
+.features-intro-content>p {
     width: 210px;
 
     color: var(--Main-Color);
@@ -110,6 +110,7 @@ articles
 }
 
 .article-preview-title {
+    margin: 0;
     height: 31px;
 
     color: var(--Text-Color);

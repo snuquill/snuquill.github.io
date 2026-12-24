@@ -1,0 +1,98 @@
+{%- comment -%}
+  Shared <head> for every layout.
+  Articles: title, summary, image and dates come from the article's own front matter and opening text.
+  Any page can override its summary with a "description" field.
+{%- endcomment -%}
+{%- assign is_article = false -%}
+{%- if page.layout == "article" -%}{%- assign is_article = true -%}{%- endif -%}
+{%- assign canonical = page.url | replace: "/index.html", "/" | absolute_url -%}
+
+{%- if page.url == "/" or page.url == "/index.html" -%}
+  {%- assign head_title = site.title -%}
+{%- else -%}
+  {%- assign head_title = page.title | default: "Page not found" -%}
+  {%- if page.page_num and page.page_num > 1 -%}
+    {%- assign head_title = head_title | append: " (page " | append: page.page_num | append: ")" -%}
+  {%- endif -%}
+  {%- assign head_title = head_title | append: " | " | append: site.title -%}
+{%- endif -%}
+
+{%- if page.description -%}
+  {%- assign head_description = page.description -%}
+{%- elsif is_article -%}
+  {%- assign head_description = content | replace: "<br", " <br" | replace: "</p>", " </p>" | replace: "</h", " </h" | strip_html | replace: "&nbsp;", " " | replace: "&amp;", "&" | normalize_whitespace | truncate: 200 -%}
+{%- else -%}
+  {%- assign head_description = page.intro | default: site.description -%}
+{%- endif -%}
+
+{%- assign head_card = "summary_large_image" -%}
+{%- if is_article and page.picture_url -%}
+  {%- assign head_image = page.picture_url -%}
+{%- elsif page.url == "/" or page.url == "/index.html" -%}
+  {%- assign head_image = site.data.homepage.top_article.image -%}
+{%- else -%}
+  {%- assign head_image = "/assets/images/logo.png" | absolute_url -%}
+  {%- assign head_card = "summary" -%}
+{%- endif -%}
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>{{ head_title | escape_once }}</title>
+  <meta name="description" content="{{ head_description | escape_once }}">
+  <link rel="canonical" href="{{ canonical }}">
+
+  <meta property="og:site_name" content="{{ site.title | escape_once }}">
+  <meta property="og:type" content="{% if is_article %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape_once }}">
+  <meta property="og:description" content="{{ head_description | escape_once }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:image" content="{{ head_image | escape_once }}">
+  <meta name="twitter:card" content="{{ head_card }}">
+  {%- if is_article %}
+  <meta property="article:published_time" content="{{ page.publish_date | date_to_xmlschema }}">
+  <meta property="article:modified_time" content="{{ page.modified_date | default: page.publish_date | date_to_xmlschema }}">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": {{ page.title | jsonify }},
+    "description": {{ head_description | jsonify }},
+    "image": [{{ head_image | jsonify }}],
+    "datePublished": {{ page.publish_date | date_to_xmlschema | jsonify }},
+    "dateModified": {{ page.modified_date | default: page.publish_date | date_to_xmlschema | jsonify }},
+    "author": [{
+      "@type": {% if page.author_name contains "SNU Quill" %}"Organization"{% else %}"Person"{% endif %},
+      "name": {{ page.author_name | jsonify }}
+    }],
+    "publisher": {
+      "@type": "Organization",
+      "name": {{ site.title | jsonify }},
+      "url": {{ "/" | absolute_url | jsonify }}
+    },
+    "mainEntityOfPage": {{ canonical | jsonify }}
+  }
+  </script>
+  {%- endif %}
+
+  <link rel="icon" href="{{ '/assets/images/logo.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css?v=5' | relative_url }}">
+  {%- if is_article %}
+  <link rel="stylesheet" href="{{ '/assets/css/article.css?v=5' | relative_url }}">
+  {%- else %}
+  <link rel="stylesheet" href="{{ '/assets/css/archives.css?v=5' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/features.css?v=5' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/staff.css?v=5' | relative_url }}">
+  {%- endif %}
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRK36XV5G8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-ZRK36XV5G8');
+  </script>
+</head>

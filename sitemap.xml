@@ -1,0 +1,31 @@
+---
+layout: null
+sitemap_pages:
+  - /
+  - /features/1
+  - /snu_society/1
+  - /arts_culture/1
+  - /opinion/1
+  - /short_articles/1
+  - /archives/1/
+  - /archives/2/
+  - /archives/3/
+  - /archives/4/
+  - /archives/5/
+  - /introduction
+  - /mission
+  - /members
+  - /join-us
+  - /letter
+  - /feedback
+  - /advertise
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {%- for path in page.sitemap_pages %}
+  <url><loc>{{ path | absolute_url }}</loc></url>
+  {%- endfor %}
+  {%- for post in site.articles %}
+  <url><loc>{{ post.url | absolute_url }}</loc><lastmod>{{ post.modified_date | default: post.publish_date | date_to_xmlschema }}</lastmod></url>
+  {%- endfor %}
+</urlset>

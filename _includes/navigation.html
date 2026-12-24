@@ -1,8 +1,8 @@
 <header>
 <div class="logo">
 <div>
-    <a href="/"><img src="/assets/images/logo.svg"></a>
-    <div id="com-name">THE SNU QUILL</div>
+    <a href="/"><img src="/assets/images/logo.png" alt="The SNU Quill home" width="100" height="100"></a>
+    {% if page.url == "/" or page.url == "/index.html" %}<h1 id="com-name">THE SNU QUILL</h1>{% else %}<div id="com-name">THE SNU QUILL</div>{% endif %}
     <div id="com-since">since 2005</div>
 </div>
 </div>

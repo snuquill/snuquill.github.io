@@ -1,22 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>{{page.title}}</title>
-        <link rel="icon" href="{{ '/assets/images/logo.svg' | relative_url }}">
-        <link rel="stylesheet" href="{{ '/assets/css/style.css?v=2' | relative_url }}">
-        <link rel="stylesheet" href="{{ '/assets/css/article.css' | relative_url }}">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRK36XV5G8"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-ZRK36XV5G8');
-</script>
-    </head>
+{% include head.html %}
     <body>
         {% include navigation.html %}
         <article>
@@ -39,7 +23,7 @@
                 {% endif %}
             </div>
             <div class="headline">
-                <p>{{ page.title }}</p>
+                <h1>{{ page.title }}</h1>
             </div>
             <div class="article-content">
                 <div>{{ content }}</div>
@@ -62,7 +46,7 @@
                         {% assign end = edition.end | date: "%s" %}
 
                         {% if pub > start and pub < end %}
-                            <div class="edition" style="line-height: 1;"><small><strong style="color: #FB4E26;">{{ edition.name }}</strong><br>{{ edition.sem }} Semester</small></div>
+                            <div class="edition" style="line-height: 1;"><small><strong style="color: var(--Main-Color);">{{ edition.name }}</strong><br>{{ edition.sem }} Semester</small></div>
                             {% break %}
                         {% endif %}
                         {% endfor %}                        

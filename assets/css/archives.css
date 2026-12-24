@@ -12,7 +12,7 @@
     flex-shrink: 0;
 }
 
-.archives-name > h3 {
+.archives-name > h1 {
     color: var(--Main-Color);
     margin: 0;
     /* Heading 3 */
