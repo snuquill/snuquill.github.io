@@ -32,7 +32,8 @@
     width: 95%;
     max-width: 720px;
 }
-.headline > h1 {
+/* :where() lets an article's own styles change this spacing, as article 220 does. */
+:where(.headline > h1) {
     margin: 1em 0;
     font-size: inherit;
     font-weight: inherit;
