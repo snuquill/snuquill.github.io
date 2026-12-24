@@ -21,7 +21,7 @@ You need:
 
 ### 1. Prepare and upload the photo
 
-1. Resize the photo to at most 1600 pixels wide, and save it as JPEG or WebP. Aim for less than 500 KB. Large photos make pages slow, especially on phones.
+1. Save a web copy of the photo as WebP, 2560 pixels wide, at 92% quality. It stays sharp on high-resolution screens, and is usually less than 700 KB. If the photo is narrower than 2560 pixels, keep its width. [Squoosh](https://squoosh.app) does this in the browser. Keep the full-size original outside this repository.
 2. In the [Amazon S3 console](https://console.aws.amazon.com/s3/), open the bucket `snuquill-public-s3`, open the folder `photo/article/`, and upload the photo. Use a file name without spaces.
 3. Copy the photo's web address. It looks like this:
 
